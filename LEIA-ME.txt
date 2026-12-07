@@ -1,0 +1,25 @@
+DRA. FLÁVIA BECKER — SITE V3
+================================
+INÍCIO: extrair ZIP e abrir index.html no navegador.
+Site estático (HTML/CSS/JS), sem banco de dados.
+
+ATUALIZAÇÕES
+- 12 imagens reais fornecidas (1 implante, 4 botox, 3 lábios, 4 odontologia estética).
+- 3 destaques na home usam fotos reais.
+- Galeria com filtros por procedimento.
+- Modo acessibilidade no canto inferior esquerdo: texto maior, alto contraste e menos animações.
+- Preferências do modo acessibilidade ficam salvas no navegador.
+- Navegação por teclado e link para pular ao conteúdo.
+- Logotipo ORIGINAL e favicon da versão anterior foram mantidos.
+- WhatsApp oficial: api.whatsapp.com/message/UMXWGCYZJ6G2K1.
+- Instagram oficial: instagram.com/draflaviabecker/.
+
+ANTES DE PUBLICAR
+- Confirmar autorizações das pessoas fotografadas e exigências de publicidade do CFO.
+- Conferir informação profissional (CRO) e inserir dados requeridos.
+- Substituir foto provisória da recepção por versão em resolução alta.
+- O formulário abre o WhatsApp oficial; este modelo de link não garante envio automático dos campos.
+- Alterações cosméticas do modo acessibilidade facilitam a leitura, mas não são certificação WCAG.
+
+ARQUIVOS DE FOTOS: site_flavia/assets/*.webp.
+Para atualizar, substitua cada foto por outra com o mesmo nome; mantenha proporções similares.
